@@ -123,6 +123,7 @@ if (config('database.default') === 'mongodb') {
 ## 📧 POST body example
 
 Post Body to Create Clients
+```json
 {
   "name": "John Doe",
   "email": "b@123.com",
@@ -133,8 +134,11 @@ Post Body to Create Clients
   "zip": "1234",
   "country": "MX"
 }
+```
+
 
 Post Body to Create Documents
+```json
 {
     "name": "Service Agreement",
     "description": "Standard service agreement for new clients",
@@ -145,6 +149,7 @@ Post Body to Create Documents
     "client_type": "User",
     "client_id": 1
 }
+```
 
 ## 🤝 Challenges
 
