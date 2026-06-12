@@ -151,17 +151,28 @@ Post Body to Create Documents
 }
 ```
 
-## 🤝 Challenges
+## 🧠 Challenges
 
-1. System was initialized with a MySQL Configuration, it was required to migrate to MongoDB
-2. Laravel and PHP Version was 8.5 (mongoDB Library was not compatible) It was required to downgrade to PHP 8.3 and refactor the libraries and dependencies for PHP, composer and Laravel
-3. First time using MongoDB
-4. Commands for laravel like composer run dev are not compatible with Windows environment only Unix systems, it was required to adapt and use the commands mentioned above
-5. A seamless and easy way of switching from MySQL to MongoDB was implemented now, the system is both DBMS compatible
+### 1. Initial Mysql Configuration
+System was initialized with a MySQL Configuration, it was required to migrate to MongoDB
+*   **Solution**: Configuration file in the `.env` file was updated and added a adaptive script according to current database type on the `database.php` file. A seamless and easy way of switching from MySQL to MongoDB was implemented now, the system is both DBMS compatible
+
+### 2. Software version compatibility
+Initially working with the most recent version of PHP, Laravel and Composer
+*   **Solution**: Laravel and PHP Version was 8.5 (mongoDB Library was not compatible) It was required to downgrade to PHP 8.3 and refactor the libraries and dependencies for PHP, composer and Laravel
+
+### 3. Learning Curve
+First time using MongoDB
+*   **Solution**: Strategy created to implement the requirement seamelessly, first desing and crate the project using MySQL and then when the systems was stable migrate having a mongoDB usage crash course and the help of AI tools
+
+### 3. OS Compatibility
+Windows and Unix based system work differently in practice
+*   **Solution**: Commands for laravel like `composer run dev` are not compatible with Windows environment only Unix systems, it was required to adapt and use the commands mentioned above
+
 
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
----
+## ✒️ Author
 Developed by **Carlos Jonathan Luna Vargas**, Software Architect.
