@@ -165,7 +165,7 @@ Initially working with the most recent version of PHP, Laravel and Composer
 First time using MongoDB
 *   **Solution**: Strategy created to implement the requirement seamelessly, first desing and crate the project using MySQL and then when the systems was stable migrate having a mongoDB usage crash course and the help of AI tools
 
-### 3. OS Compatibility
+### 4. OS Compatibility
 Windows and Unix based system work differently in practice
 *   **Solution**: Commands for laravel like `composer run dev` are not compatible with Windows environment only Unix systems, it was required to adapt and use the commands mentioned above
 
